@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neon Snake</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/tone@latest/build/Tone.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="game-header">
+      <h1 class="game-title">Neon Snake</h1>
+      <div class="game-subtitle">
+        <span id="languageSelector">EN</span>
+        <span class="divider">|</span>
+        <span id="modeSelector">Classic Mode</span>
+      </div>
+    </header>
+
+    <main class="game-main">
+      <section class="stats-row">
+        <div class="stat">
+          <span id="scoreLabel" class="stat-label">Score</span>
+          <span id="scoreDisplay" class="stat-value">0</span>
+        </div>
+        <div class="stat">
+          <span id="bestLabel" class="stat-label">Best</span>
+          <span id="bestScoreDisplay" class="stat-value">0</span>
+        </div>
+        <div class="stat">
+          <span id="timeLabel" class="stat-label">Time</span>
+          <span id="timeDisplay" class="stat-value">00:00</span>
+        </div>
+      </section>
+
+      <section class="game-frame">
+        <canvas id="gameCanvas" width="480" height="480"></canvas>
+        <div id="messageOverlay" class="message-overlay">
+          <div class="message-box">
+            <h2 class="message-title"></h2>
+            <p class="message-text"></p>
+            <div class="message-stats">
+              <span id="finalScore"></span>
+              <span id="finalTime"></span>
+              <span id="finalApples"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls-row">
+        <button id="startPauseButton" class="control-button">Start</button>
+        <button id="restartButton" class="control-button">Restart</button>
+        <button id="speedButton" class="control-button">Speed: Normal</button>
+        <button id="soundButton" class="control-button">Sound: On</button>
+      </section>
+
+      <section class="mobile-controls">
+        <div class="mobile-row">
+          <button class="mobile-btn" data-dir="up">▲</button>
+        </div>
+        <div class="mobile-row">
+          <button class="mobile-btn" data-dir="left">◀</button>
+          <button class="mobile-btn" data-dir="down">▼</button>
+          <button class="mobile-btn" data-dir="right">▶</button>
+        </div>
+      </section>
+
+      <p id="infoText" class="info-text">
+        Move: WASD or Arrow keys · Pause: Space · Restart: R
+      </p>
+    </main>
+  </div>
+</body>
+</html>
