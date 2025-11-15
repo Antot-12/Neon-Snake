@@ -21,7 +21,7 @@ Features include:
 
 ## Table of Contents
 
-1. [Intro](#Neon Snake)
+1. [Language Toggle Screenshot](#language-toggle-screenshot) 
 2. [How to Download and Run](#how-to-download-and-run)  
    - [Option 1: Using Git (recommended)](#option-1-using-git-recommended)  
    - [Option 2: Download ZIP](#option-2-download-zip)  
@@ -37,7 +37,6 @@ Features include:
    - [Sounds (Tone.js)](#sounds-tonejs)  
    - [Saved Settings (localStorage)](#saved-settings-localstorage)  
 6. [Translations & Languages](#translations--languages)  
-   - [Language Toggle Screenshot](#language-toggle-screenshot)  
    - [How Translations Work in Code](#how-translations-work-in-code)  
    - [Adding a New Language](#adding-a-new-language)  
 7. [Customizing the Game](#customizing-the-game)
@@ -518,3 +517,4 @@ Here are some common things you might want to modify:
   * Use different note pitches in the `play*Sound` functions.
 
 ---
+
